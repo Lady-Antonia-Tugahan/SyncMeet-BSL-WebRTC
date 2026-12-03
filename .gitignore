@@ -1,0 +1,18 @@
+# Sensitive credentials and OAuth secrets
+config.bzg
+.env
+.env.*
+!.env.example
+
+# SSL/TLS certificates and private keys
+cert/
+*.pem
+*.key
+
+# Downloaded installers
+*.deb
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
